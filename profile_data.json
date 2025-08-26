@@ -1,0 +1,75 @@
+{
+  "full_name": "João Silva Santos",
+  "email": "joao.silva@email.com",
+  "phone_number": "+55 11 99999-9999",
+  "linkedin_url": "https://linkedin.com/in/joao-silva-santos",
+  "github_url": "https://github.com/joaosilva",
+  "professional_summary": "Desenvolvedor Full Stack com 5 anos de experiência em desenvolvimento web, especializado em Python, JavaScript e tecnologias cloud. Apaixonado por resolver problemas complexos e criar soluções escaláveis que impactam positivamente os usuários.",
+  "skills": [
+    "Python",
+    "FastAPI",
+    "JavaScript",
+    "React",
+    "Node.js",
+    "PostgreSQL",
+    "MongoDB",
+    "Docker",
+    "AWS",
+    "Git",
+    "REST APIs",
+    "Microservices",
+    "Agile/Scrum"
+  ],
+  "education": [
+    {
+      "institution": "Universidade de São Paulo",
+      "degree": "Bacharelado em Ciência da Computação",
+      "start_date": "2018-02",
+      "end_date": "2022-12"
+    },
+    {
+      "institution": "Coursera - Google Cloud",
+      "degree": "Certificação em Cloud Architecture",
+      "start_date": "2023-01",
+      "end_date": "2023-06"
+    }
+  ],
+  "experience": [
+    {
+      "company": "TechCorp Solutions",
+      "position": "Desenvolvedor Full Stack Sênior",
+      "start_date": "2022-01",
+      "end_date": "2024-08",
+      "description": [
+        "Desenvolveu e manteve aplicações web usando Python/FastAPI e React",
+        "Implementou arquiteturas de microserviços escaláveis na AWS",
+        "Liderou equipe de 3 desenvolvedores juniores",
+        "Reduziu tempo de resposta das APIs em 40% através de otimizações"
+      ]
+    },
+    {
+      "company": "StartupInovadora Ltda",
+      "position": "Desenvolvedor Python",
+      "start_date": "2020-06",
+      "end_date": "2021-12",
+      "description": [
+        "Criou APIs REST robustas usando Django e PostgreSQL",
+        "Implementou sistema de autenticação e autorização",
+        "Desenvolveu scripts de automação que economizaram 20h/semana",
+        "Colaborou com equipe de design para melhorar UX"
+      ]
+    },
+    {
+      "company": "FreelanceProjects",
+      "position": "Desenvolvedor Web Freelancer",
+      "start_date": "2019-01",
+      "end_date": "2020-05",
+      "description": [
+        "Desenvolveu mais de 15 websites responsivos usando HTML, CSS e JavaScript",
+        "Criou sistemas de gerenciamento de conteúdo personalizados",
+        "Integrou APIs de pagamento e sistemas de e-commerce",
+        "Manteve relacionamento direto com clientes e gerenciei projetos"
+      ]
+    }
+  ]
+}

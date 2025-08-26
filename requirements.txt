@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+fpdf2
+httpx
+google-api-python-client
+google-auth-oauthlib
+python-dotenv
